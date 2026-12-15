@@ -162,7 +162,6 @@ Food-Delivery-Analysis/
 │   └── Dashboard_Screenshot.png
 │
 ├── README.md
-└── .gitignore
 ```
 
 ## 🎯 Skills Demonstrated
