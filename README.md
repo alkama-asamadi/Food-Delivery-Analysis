@@ -134,11 +134,13 @@ Developed an interactive dashboard to monitor key business metrics and performan
 
 *Note: Delivery performance categories are defined for this project and are not industry-standard service-level benchmarks.*
 
+
 ## 📈 Power BI Dashboard Preview
 
 The interactive dashboard provides an overview of food delivery sales, order performance, restaurant rankings, payment methods, and weekday trends.
 
-![Food Delivery Performance Dashboard](Screenshots/Dashboard_Screenshot.png)
+![Food Delivery Performance Dashboard](Dashboard_Screenshot.png)
+
 
 ## 📁 Project Folder Structure
 
