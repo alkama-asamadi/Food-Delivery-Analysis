@@ -188,5 +188,5 @@ It helped develop practical skills in Excel, Python, MySQL, Power BI, data valid
 
 **Project Category:** Data Analytics | Business Intelligence
 
-**Technologies:** Python • MySQL • Power BI • Pandas • NumPy
+**Technologies:** Excel • Python • MySQL • Power BI • Pandas • NumPy
 
