@@ -182,7 +182,7 @@ Food-Delivery-Analysis/
 
 This project demonstrates an end-to-end data analytics process, from raw data preparation to SQL analysis and interactive dashboard development.
 
-It helped develop practical skills in Python, MySQL, Power BI, data validation, and business analysis.
+It helped develop practical skills in Excel, Python, MySQL, Power BI, data validation, and business analysis.
 
 ---
 
